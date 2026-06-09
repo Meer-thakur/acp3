@@ -1,0 +1,3 @@
+message = "congragualations for your new car"
+name = input("type your name : ")
+print(answer)
